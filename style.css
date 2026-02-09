@@ -1,0 +1,47 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.tekster {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 10px;
+  padding: 20px;
+}
+
+.tekstogbillede {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px;
+  padding: 20px;
+}
+
+.billede {
+  order: 1;
+}
+.tekst1 {
+  order: 2;
+}
+.tekst2 {
+  order: 3;
+}
+
+@media (min-width: 768px) {
+  .tekster {
+    grid-template-columns: 1fr 1fr 1fr;
+    .billede {
+      order: 2;
+    }
+    .tekst1 {
+      order: 1;
+    }
+    .tekst2 {
+      order: 3;
+    }
+  }
+}
